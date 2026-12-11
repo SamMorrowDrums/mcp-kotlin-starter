@@ -1,6 +1,6 @@
 plugins {
     kotlin("jvm") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("plugin.serialization") version "2.5.0"
     id("com.ncorti.ktfmt.gradle") version "0.28.0"
     application
 }
