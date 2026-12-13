@@ -12,7 +12,7 @@ version = "1.0.0"
 repositories { mavenCentral() }
 
 val mcpVersion = "0.16.0"
-val ktorVersion = "3.6.1"
+val ktorVersion = "3.6.2"
 
 dependencyLocking { lockAllConfigurations() }
 
