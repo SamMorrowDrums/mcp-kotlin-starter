@@ -68,7 +68,7 @@ java -jar build/libs/mcp-kotlin-starter-1.0.0-all.jar
 
 # Run server (HTTP transport)
 ./gradlew runHttp
-# SSE endpoint: http://localhost:3000/
+# Streamable HTTP endpoint: http://localhost:3000/mcp
 ```
 
 ## Linting & Formatting

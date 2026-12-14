@@ -22,7 +22,7 @@
   ],
   "remotes": [
     {
-      "type": "sse",
+      "type": "streamable-http",
       "url": "http://localhost:3000/mcp",
       "description": "Local HTTP server (run `./gradlew runHttp` first)"
     }

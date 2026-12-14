@@ -63,12 +63,12 @@ cd mcp-kotlin-starter
 **HTTP transport** (for remote/web deployment):
 ```bash
 ./gradlew runHttp
-# SSE endpoint: http://localhost:3000/
+# Streamable HTTP endpoint: http://localhost:3000/mcp
 ```
 
 The SDK enables DNS rebinding protection by default. HTTP clients using localhost
 or loopback addresses work without additional configuration. For remote deployments,
-configure explicit `allowedHosts` and `allowedOrigins` in `HttpMain.kt`'s `mcp` call
+configure explicit `allowedHosts` and `allowedOrigins` in `HttpMain.kt`'s `mcpStreamableHttp` call
 rather than disabling this protection.
 
 ## 🔧 VS Code Integration
