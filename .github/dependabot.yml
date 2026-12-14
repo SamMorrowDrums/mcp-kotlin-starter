@@ -8,6 +8,9 @@ updates:
       kotlin:
         patterns:
           - "org.jetbrains.kotlin*"
+          # Gradle plugin aliases from kotlin("jvm") / kotlin("plugin.serialization")
+          - "jvm"
+          - "plugin.serialization"
       ktor:
         patterns:
           - "io.ktor*"
